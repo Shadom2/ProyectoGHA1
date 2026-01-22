@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caso de Estudio CI/CD: YouTube</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; max-width: 800px; }
+        h1, h2 { color: #d32f2f; }
+        .section { margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px; }
+        ul { list-style-type: square; }
+    </style>
+</head>
+<body>
+    <h1>Caso de Estudio: YouTube y Google Engineering</h1>
+    <p>YouTube es la plataforma de video más grande del mundo. Su objetivo con CI/CD es eliminar cuellos de botella y permitir actualizaciones diarias sin romper el sitio[cite: 334, 337].</p>
+
+    <div class="section">
+        <h2>El Problema (Estado Anterior)</h2>
+        <ul>
+            <li><strong>Código Gigante:</strong> Mover una cosa pequeña podía romper otra sin querer[cite: 344].</li>
+            <li><strong>Miedo a actualizar:</strong> Actualizar era un riesgo; si fallaba, millones de usuarios se quedaban sin servicio[cite: 346, 347].</li>
+            <li><strong>Dependencia Humana:</strong> Se dependía de ingenieros para validar manualmente configuraciones[cite: 348].</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>La Solución (Implementación CI/CD)</h2>
+        <ul>
+            <li><strong>Integración Continua (CI):</strong> Cada commit dispara pruebas unitarias automáticas. Si falla, se rechaza el cambio[cite: 351, 352].</li>
+            <li><strong>Desacoplamiento:</strong> Se rompió el "monolito" de Python en microservicios independientes[cite: 353].</li>
+            <li><strong>Contenedores:</strong> Uso de contenedores efímeros (Borg/Kubernetes) para entornos de prueba rápidos[cite: 354].</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>El Pipeline</h2>
+        <p>El flujo implementado sigue este orden:</p>
+        <ol>
+            <li><strong>Developer:</strong> Escribe código localmente[cite: 376].</li>
+            <li><strong>GitHub (Repo):</strong> Sube cambios al repositorio central[cite: 377].</li>
+            <li><strong>Jenkins/Build (CI):</strong> Ejecuta Unit Tests automáticamente[cite: 381, 383].</li>
+            <li><strong>Producción:</strong> Si todo pasa, se despliega a los servidores de YouTube[cite: 387].</li>
+        </ol>
+    </div>
+    
+    <footer>
+        <p>Fuente: Casos de Uso CICD YouTube - Pablo Brito</p>
+    </footer>
+</body>
+</html>
